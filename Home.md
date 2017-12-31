@@ -6,6 +6,7 @@ A boilerplate for php webapps, without the need to go object orientated for ever
 ### It includes
 - User registration
 - User management
+- OAuth implementation
 - Cookie and Session Management
 - Multilanguage support (i18n, gettext. Supplied languages: en_GB & de_DE)
 - XSS and CSRF protection
