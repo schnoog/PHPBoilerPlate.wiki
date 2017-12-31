@@ -75,10 +75,7 @@ Copy the supplied sample configuration
 ```
 cp app/config/main_config.php.dist app/config/main_config.php
 ```
-#### Edit at least the following sections:
-- ///PAGE (set you page url and your ajax backend url)
-- ///DATABASE (setup your database credentials)
-- ///SECURITY (set the token to a random string)
+#### Edit the file according your needings
 
 ## Done
 You should now be able to access the system.
