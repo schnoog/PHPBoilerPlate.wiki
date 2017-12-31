@@ -29,6 +29,8 @@ A boilerplate for php webapps, without the need to go object orientated for ever
 - anti-xss -- anti-xss (https://github.com/voku/anti-xss |MIT license)
 - werx/validation -- werx/validation (https://github.com/werx/validation |MIT License)
 - jQuery Form Validator -- formvalidator.net (http://www.formvalidator.net |MIT License)
+- Hybridauth -- Hybridauth 3.0 (https://hybridauth.github.io |MIT License)
+- fontawesome -- Font Awesome (http://fontawesome.io/ |MIT License & SIL OFL 1.1)
 
 ## Requirements
 - A webserver capable to run php (with intl extension, PHP 5.6.0+, PDO extension , OpenSSL extension)
